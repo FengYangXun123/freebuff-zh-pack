@@ -1,7 +1,17 @@
 {
   "format": 1,
-  "pack_version": "0.1.2",
+  "pack_version": "0.1.4",
   "verified": {
+    "0.0.209": {
+      "pristine_sha256_16": "0a7adc3a5d1c6a9a",
+      "patched_sha256_16": "322dc9b6b16cbddc",
+      "note": "候选包：pristine 取自官方 0.0.209 安装包（SHA-512 与 latest.yml 逐字一致、SHA-256 与 GitHub API digest 一致）；patched 为本包 0.1.4 词典在沙箱干净 asar 上的实测值（7,052 条、13/13 闸门全绿、幂等哈希一致），随词典变化仅作状态参考不作断言；GUI 启动页中文已实测验收"
+    },
+    "0.0.208": {
+      "pristine_sha256_16": "5addada7c8baa73f",
+      "patched_sha256_16": "208409ecc8b6bc5b",
+      "note": "候选包：pristine 取自官方 0.0.208 安装包（SHA-512 与 latest.yml 逐字一致、SHA-256 与 GitHub API digest 一致）；patched 为本包 0.1.3 词典在沙箱干净 asar 上的实测值（6,753 条、13/13 闸门全绿、幂等哈希一致），随词典变化仅作状态参考不作断言；GUI 启动页中文已实测验收"
+    },
     "0.0.206": {
       "pristine_sha256_16": "b768b8c718179c6e",
       "patched_sha256_16": "563c9a0e905e2bfc",
@@ -20,19 +30,19 @@
   },
   "range": {
     "min": "0.0.196",
-    "max": "0.0.206",
+    "max": "0.0.209",
     "policy": "warn"
   },
   "hard_refuse": [
     "fuse_asar_integrity_on",
     "architecture_orchestrator_missing"
   ],
-  "remote_dict_last_verified": "2026-11-27",
+  "remote_dict_last_verified": "2026-12-06",
   "community_snapshot": {
     "source": "Kfowever/freebuff-zh-patch",
-    "repo_release": "v0.11.12",
-    "lib_self_version": "0.10.10",
-    "fetched": "2026-11-27（release 资产，SHA-256 与清单双源复核）",
-    "note": "上游安装器版本号与库文件内 PATCH_VERSION 不同步（其内部双轨）；本轮整表同步 exact 3947 条，重叠 1517 条沿用我方措辞，净增 558 条 → 合并词典 6386"
+    "repo_release": "v0.11.14",
+    "lib_self_version": "0.10.12",
+    "fetched": "2026-12-06（release 资产，SHA-256 与清单双源复核）",
+    "note": "上游安装器版本号与库文件内 PATCH_VERSION 不同步（其内部双轨）；本轮整表同步 exact 4618 + settingsFragments 40，旧快照独有保留 17 → 社区档 4666 条；重叠 1539 条沿用我方措辞，净增 308 条 → 合并词典 7052"
   }
 }

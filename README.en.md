@@ -31,6 +31,8 @@ Since 0.0.201 the Freebuff Desktop UI comes from the freebuff.com web app; the v
 
 ## Compatibility
 
+- **0.0.209**: file-level verified with v0.1.4 candidate — official package sha512/sha256 match both sources, fuse still OFF/ON, sandbox install against pristine asar passed (7,052 entries, 13/13 gates green, idempotent hash identical); pristine sha `0a7adc3a…` / patched `322dc9b6…`; GUI acceptance pending
+- **0.0.208**: file-level verified with v0.1.3 candidate — official package sha512/sha256 match both sources, fuse still OFF/ON, sandbox install against pristine asar passed (6,753 entries, 13/13 gates green, idempotent hash identical); pristine sha `5addada7…` / patched `208409ec…`; GUI acceptance pending
 - **0.0.206**: verified with v0.1.2 — official package sha512 matches `latest.yml`, fuse still OFF/ON, sandbox install against pristine asar passed (6,386 entries, all gates green); pristine sha `b768b8c7…` / patched `563c9a0e…`
 - 0.0.205: verified with v0.1.1 (clean-install round trip on real hardware; earlier dictionary snapshot)
 - 0.0.204: verified with v0.1.0 (earlier dictionary snapshot)
