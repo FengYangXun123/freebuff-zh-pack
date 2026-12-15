@@ -2,7 +2,7 @@
 
 非官方的 Freebuff Desktop 中文界面补丁。运行时注入，不改服务端数据、不访问网络（唯一例外：可选的「检查更新」，可 `--no-net` 关闭）、可完整还原。
 
-> 当前适配：**Freebuff Desktop 0.0.209**（Windows x64）· 兼容矩阵见 `manifests/compat-matrix.md` · 无自动推送，请 Star 收 Release 通知
+> 当前适配：**Freebuff Desktop 0.0.211**（Windows x64）· 兼容矩阵见 `manifests/compat-matrix.md` · 无自动推送，请 Star 收 Release 通知
 
 ## 它做什么
 

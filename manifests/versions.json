@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "pack_version": "0.1.4",
+  "pack_version": "0.1.5",
   "verified": {
     "0.0.209": {
       "pristine_sha256_16": "0a7adc3a5d1c6a9a",
@@ -26,23 +26,28 @@
       "pristine_sha256_16": "af684513edb0c024",
       "patched_sha256_16": "86f8885c1ecf768a",
       "note": "pristine/patched 均为 v0.1.0 词典内容下的实测值；patched 值随词典变化，仅作状态参考不作断言"
+    },
+    "0.0.211": {
+      "pristine_sha256_16": "7a6e7026079904dc",
+      "patched_sha256_16": "5468ad2d5a2cc4c0",
+      "note": "候选包：pristine 取自官方 0.0.211 安装包（SHA-512 与 latest.yml 逐字一致、SHA-256 与 GitHub API digest 一致）；patched 为本包 0.1.5 词典在沙箱干净 asar 上的实测值（8174 条、13/13 闸门全绿、幂等哈希一致），随词典变化仅作状态参考不作断言；GUI 真机验收通过（主界面/设置 18 分区/用量全中文，聊天零误伤）"
     }
   },
   "range": {
     "min": "0.0.196",
-    "max": "0.0.209",
+    "max": "0.0.211",
     "policy": "warn"
   },
   "hard_refuse": [
     "fuse_asar_integrity_on",
     "architecture_orchestrator_missing"
   ],
-  "remote_dict_last_verified": "2026-12-06",
+  "remote_dict_last_verified": "2026-12-15",
   "community_snapshot": {
     "source": "Kfowever/freebuff-zh-patch",
-    "repo_release": "v0.11.14",
-    "lib_self_version": "0.10.12",
-    "fetched": "2026-12-06（release 资产，SHA-256 与清单双源复核）",
-    "note": "上游安装器版本号与库文件内 PATCH_VERSION 不同步（其内部双轨）；本轮整表同步 exact 4618 + settingsFragments 40，旧快照独有保留 17 → 社区档 4666 条；重叠 1539 条沿用我方措辞，净增 308 条 → 合并词典 7052"
+    "repo_release": "v0.11.16",
+    "lib_self_version": "0.10.14",
+    "fetched": "2026-12-15（release 资产，SHA-256 与清单双源复核）",
+    "note": "整表同步 exact 6059 + settingsFragments 40 与旧快照并集（旧独有 74 保留、0 丢失）→ 社区档 6164 条；合并词典 8174 条（zh-main 1185 + zh-remote 2926 + zh-community 6164 去重）"
   }
 }
